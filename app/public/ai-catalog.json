@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-05",
-  "checked": "2026-12-05",
+  "updated": "2026-12-06",
+  "checked": "2026-12-06",
   "about": {"note":"AI 모델 값표(OpenAI·Claude, 입력·출력 100만 토큰당 달러, 출시일, 글 출력 여부, 문맥 길이). scripts/ai-catalog/refresh.mjs가 하루 한 번 만들어요. 손으로 고치지 마세요.","sources":{"openrouter":"https://openrouter.ai/api/v1/models","modelsdev":"https://models.dev/api.json (MIT License, Copyright (c) 2025 models.dev)"}},
   "models": [
     {"id":"anthropic/claude-fable-5","in":10,"out":50,"date":"2026-06-09","text":true,"ctx":1000000,"src":"or"},
@@ -23,9 +23,6 @@
     {"id":"anthropic/claude-sonnet-4.6","in":3,"out":15,"date":"2026-02-17","text":true,"ctx":1000000,"src":"or"},
     {"id":"anthropic/claude-sonnet-5","in":2,"out":10,"date":"2026-06-30","text":true,"ctx":1000000,"src":"or"},
     {"id":"anthropic/claude-sonnet-5.5","in":2,"out":10,"date":"2026-09-28","text":true,"ctx":1000000,"src":"or"},
-    {"id":"openai/gpt-3.5-turbo-0613","in":1,"out":2,"date":"2024-01-25","text":true,"ctx":4095,"src":"or"},
-    {"id":"openai/gpt-3.5-turbo-16k","in":3,"out":4,"date":"2023-08-28","text":true,"ctx":16385,"src":"or"},
-    {"id":"openai/gpt-4","in":30,"out":60,"date":"2023-05-28","text":true,"ctx":8191,"src":"or"},
     {"id":"openai/gpt-4.1","in":2,"out":8,"date":"2025-04-14","text":true,"ctx":1047576,"src":"or"},
     {"id":"openai/gpt-4.1-mini","in":0.4,"out":1.6,"date":"2025-04-14","text":true,"ctx":1047576,"src":"or"},
     {"id":"openai/gpt-4.1-nano","in":0.1,"out":0.4,"date":"2025-04-14","text":true,"ctx":1047576,"src":"or"},
@@ -84,7 +81,7 @@
     {"id":"openai/gpt-daybreak-blue-latest","in":5,"out":30,"date":"2026-08-07","text":true,"ctx":1050000,"src":"md"},
     {"id":"openai/gpt-daybreak-red-latest","in":12.5,"out":75,"date":"2026-08-07","text":true,"ctx":400000,"src":"md"},
     {"id":"openai/gpt-oss-120b","in":0.09,"out":0.36,"date":"2025-08-05","text":true,"ctx":131072,"src":"or"},
-    {"id":"openai/gpt-oss-20b","in":0.17,"out":0.36,"date":"2025-08-05","text":true,"ctx":131072,"src":"or"},
+    {"id":"openai/gpt-oss-20b","in":0.03,"out":0.13,"date":"2025-08-05","text":true,"ctx":131072,"src":"or"},
     {"id":"openai/gpt-oss-safeguard-20b","in":0.17,"out":0.36,"date":"2025-10-29","text":true,"ctx":131072,"src":"or"},
     {"id":"openai/o3","in":2,"out":8,"date":"2025-04-16","text":true,"ctx":200000,"src":"or"},
     {"id":"openai/o3-pro","in":20,"out":80,"date":"2025-06-10","text":true,"ctx":200000,"src":"or"},
