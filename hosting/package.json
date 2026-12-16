@@ -19,6 +19,6 @@
     "check": "wrangler deploy --dry-run --outdir .wrangler/dry-run && wrangler deploy -c wrangler.admin.jsonc --dry-run --outdir .wrangler/dry-run-admin"
   },
   "devDependencies": {
-    "wrangler": "4.158.0"
+    "wrangler": "4.168.0"
   }
 }
