@@ -11,7 +11,7 @@ jobs:
       # 액션은 커밋 SHA로 고정(태그가 바뀌어도 같은 코드). 업데이트는 Dependabot이 PR로 올림
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with: { node-version: 22 }
       # 엔진 시험 가운데 PDF 교재를 읽는 것(prepare·check)은 pdf.js가 필요함(Skill 사용자 PC처럼). 엔진에서 찾을 수 있게 맨 위 폴더에 앱과 같은 판을 둠
       # 쪽 그림(pdftoppm)도 Skill 사용자 PC처럼 그려 보게 poppler를 둠(없으면 그 단계만 건너뛰는 시험도 따로 있음)
@@ -51,7 +51,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with: { node-version: 22 }
       - name: doctor·prepare·check·publish(가짜)·pack
         run: |
@@ -67,7 +67,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with: { node-version: 22 }
       - name: 바로 공개 서버 테스트
         run: npm --prefix hosting ci && npm --prefix hosting test
