@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-23",
-  "checked": "2026-12-31",
+  "updated": "2027-01-02",
+  "checked": "2027-01-02",
   "about": {"note":"AI 모델 값표(OpenAI·Claude, 입력·출력 100만 토큰당 달러, 출시일, 글 출력 여부, 문맥 길이). scripts/ai-catalog/refresh.mjs가 하루 한 번 만들어요. 손으로 고치지 마세요.","sources":{"openrouter":"https://openrouter.ai/api/v1/models","modelsdev":"https://models.dev/api.json (MIT License, Copyright (c) 2025 models.dev)"}},
   "models": [
     {"id":"anthropic/claude-fable-5","in":10,"out":50,"date":"2026-06-09","text":true,"ctx":1000000,"src":"or"},
@@ -87,7 +87,7 @@
     {"id":"openai/gpt-daybreak-red-latest","in":12.5,"out":75,"date":"2026-08-07","text":true,"ctx":400000,"src":"md"},
     {"id":"openai/gpt-oss-120b","in":0.09,"out":0.36,"date":"2025-08-05","text":true,"ctx":131072,"src":"or"},
     {"id":"openai/gpt-oss-20b","in":0.03,"out":0.13,"date":"2025-08-05","text":true,"ctx":131072,"src":"or"},
-    {"id":"openai/gpt-oss-safeguard-20b","in":0.17,"out":0.36,"date":"2025-10-29","text":true,"ctx":131072,"src":"or"},
+    {"id":"openai/gpt-oss-safeguard-20b","in":0.07,"out":0.2,"date":"2025-10-29","text":true,"ctx":131072,"src":"or"},
     {"id":"openai/text-embedding-3-large","in":0.13,"out":0,"date":"2024-01-25","text":true,"ctx":8191,"src":"md"},
     {"id":"openai/text-embedding-3-small","in":0.02,"out":0,"date":"2024-01-25","text":true,"ctx":8191,"src":"md"},
     {"id":"openai/text-embedding-ada-002","in":0.1,"out":0,"date":"2022-12-15","text":true,"ctx":8192,"src":"md"}
